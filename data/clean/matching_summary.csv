@@ -1,0 +1,21 @@
+﻿ŠKOLA_ID,OPŠTINA,REGION_EN,category,n_associations,matching_basis
+Plužine | Bajo Pivljanin,Plužine,North,Critical,6,"Piva, Durmitor"
+Pljevlja | Živko Džuver,Pljevlja,North,Critical,1,Pljevlja
+Danilovgrad | Blažo Mraković,Danilovgrad,Centre,Critical,2,Danilovgrad
+Pljevlja | Kruševo,Pljevlja,North,Critical,1,Pljevlja
+Cetinje | Šunjo Pešikan,Cetinje,Centre,Critical,2,Cetinje
+Nikšić | Janko Bjelica,Nikšić,Centre,Critical,0,
+Pljevlja | Mataruge,Pljevlja,North,Critical,1,Pljevlja
+Nikšić | Braća Bulajić,Nikšić,Centre,Critical,0,
+Nikšić | Jovan Draganić,Nikšić,Centre,Critical,0,
+Pljevlja | Vladimir Rolović,Pljevlja,North,Critical,1,Pljevlja
+Kolašin | Međuriječje,Kolašin,North,Critical,1,Morača
+Kolašin | Dr Radosav Jagoš Vešović,Kolašin,North,Critical,0,
+Pljevlja | Dušan Ivović,Pljevlja,North,Critical,1,Pljevlja
+Pljevlja | Radoje Kontić,Pljevlja,North,Critical,1,Pljevlja
+Podgorica | Šćepan Đukić,Podgorica,Centre,Critical,3,Vasojevići
+Pljevlja | Jakub Kubur,Pljevlja,North,High risk,1,Pljevlja
+Nikšić | Jovan Gnjatović,Nikšić,Centre,High risk,0,
+Šavnik | Bogdan Kotlica,Šavnik,North,High risk,4,Durmitor
+Andrijevica | Milić Keljanović,Andrijevica,North,High risk,3,Vasojevići
+Bijelo Polje | Krsto Radojević,Bijelo Polje,North,High risk,0,
